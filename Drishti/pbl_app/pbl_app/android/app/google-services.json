@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "317901724057",
+    "firebase_url": "https://drishti-2e6d4-default-rtdb.firebaseio.com",
+    "project_id": "drishti-2e6d4",
+    "storage_bucket": "drishti-2e6d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317901724057:android:2fdb4fda6cdd29bd649b08",
+        "android_client_info": {
+          "package_name": "com.example.pbl_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "317901724057-3at76k1khm0uq53iur1e1q3pnjitbbj9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.pbl_app",
+            "certificate_hash": "ce69f952895ec4561914dc7ca63d933eee5d6d25"
+          }
+        },
+        {
+          "client_id": "317901724057-05kpnp2qh7o9ttou0q10gl09kfbligjh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4o1UboXhY-Tn89qAoqmH3WRaANpNvwKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "317901724057-05kpnp2qh7o9ttou0q10gl09kfbligjh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

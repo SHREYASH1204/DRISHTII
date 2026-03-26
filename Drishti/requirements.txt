@@ -1,0 +1,14 @@
+torch
+opencv-python
+opencv-contrib-python
+ultralytics
+numpy
+pandas
+scikit-learn
+matplotlib
+fastapi
+paho-mqtt
+streamlit
+firebase-admin
+requests
+python-dotenv

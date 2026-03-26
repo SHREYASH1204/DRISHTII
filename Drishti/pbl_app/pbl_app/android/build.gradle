@@ -1,0 +1,47 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+ext {
+    compileSdkVersion = 35
+    targetSdkVersion = 35
+    minSdkVersion = 21
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+// Ensure all Android library projects (plugins) have SDK versions set
+subprojects { subproject ->
+    subproject.plugins.withId('com.android.library') {
+        def androidExt = subproject.extensions.findByName('android')
+        if (androidExt != null) {
+            try {
+                if (!androidExt.hasProperty('compileSdkVersion') || androidExt.compileSdkVersion == null) {
+                    androidExt.compileSdkVersion = rootProject.ext.compileSdkVersion
+                }
+                if (androidExt.defaultConfig != null) {
+                    if (!androidExt.defaultConfig.hasProperty('targetSdkVersion') || androidExt.defaultConfig.targetSdkVersion == null) {
+                        androidExt.defaultConfig.targetSdkVersion = rootProject.ext.targetSdkVersion
+                    }
+                    if (!androidExt.defaultConfig.hasProperty('minSdkVersion') || androidExt.defaultConfig.minSdkVersion == null) {
+                        androidExt.defaultConfig.minSdkVersion = rootProject.ext.minSdkVersion
+                    }
+                }
+            } catch (Exception ignored) {
+            }
+        }
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

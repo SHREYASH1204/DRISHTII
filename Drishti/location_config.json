@@ -1,0 +1,16 @@
+{
+  "default_location": {
+    "name": "Dadar Station",
+    "lat": 19.0176,
+    "lng": 72.8426,
+    "description": "Dadar Railway Station, Mumbai"
+  },
+  "camera_locations": {
+    "cam0": { "name": "Gate A — Entry", "lat": 19.0180, "lng": 72.8421 },
+    "cam1": { "name": "Platform 1",     "lat": 19.0175, "lng": 72.8425 },
+    "cam2": { "name": "Platform 2",     "lat": 19.0173, "lng": 72.8428 },
+    "cam3": { "name": "Exit B",         "lat": 19.0170, "lng": 72.8432 },
+    "cam4": { "name": "Foot-over Bridge","lat": 19.0178, "lng": 72.8418 },
+    "direct_sync": { "name": "Dadar Station", "lat": 19.0176, "lng": 72.8426 }
+  }
+}
