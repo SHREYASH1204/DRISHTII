@@ -1,0 +1,32 @@
+# Credentials and Secrets
+**/firebase-service-account.json
+.env
+secrets.py
+
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+dist/
+build/
+.venv/
+
+# Flutter / Dart
+**/pbl_app/pbl_app/build/
+**/pbl_app/pbl_app/.dart_tool/
+**/pbl_app/pbl_app/.flutter-plugins
+**/pbl_app/pbl_app/.flutter-plugins-dependencies
+
+# Media and Data
+**/sample_videos/*.mp4
+*.db
+offline_alerts.json
+
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS specific
+.DS_Store
+Thumbs.db
